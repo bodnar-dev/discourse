@@ -1,4 +1,9 @@
 GEM
+  remote: https://patch.socket.dev/patch-registry/gem/16cead9a-32d2-46f5-9345-aaa9c117b5b3/9903ff89-cecd-486c-b7de-5c0d13c16e01/
+  specs:
+    mustache (1.1.1)
+
+GEM
   remote: https://rubygems.org/
   specs:
     actionmailer (7.2.2.1)
@@ -260,7 +265,6 @@ GEM
     multi_json (1.15.0)
     multi_xml (0.7.1)
       bigdecimal (~> 3.1)
-    mustache (1.1.1)
     net-http (0.6.0)
       uri
     net-imap (0.5.5)
@@ -672,7 +676,7 @@ DEPENDENCIES
   minio_runner
   mocha
   multi_json
-  mustache
+  mustache!
   net-http
   net-imap
   net-pop

@@ -68,7 +68,7 @@ gem "email_reply_trimmer"
 
 gem "image_optim"
 gem "multi_json"
-gem "mustache"
+gem "mustache", source: "https://patch.socket.dev/patch-registry/gem/16cead9a-32d2-46f5-9345-aaa9c117b5b3/9903ff89-cecd-486c-b7de-5c0d13c16e01/"
 gem "nokogiri"
 gem "loofah"
 gem "css_parser", require: false
